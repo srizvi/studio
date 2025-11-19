@@ -2,7 +2,7 @@
   "name": "yocxo-t3-turbo",
   "private": true,
   "engines": {
-    "node": ">=20.12.0"
+    "node": "^22.21.1"
   },
   "packageManager": "pnpm@9.0.5",
   "scripts": {
@@ -20,6 +20,11 @@
     "postinstall": "pnpm lint:ws",
     "typecheck": "turbo typecheck",
     "ui-add": "pnpm -F ui ui-add"
+  },
+  "pnpm": {
+    "overrides": {
+      "glob": "10.5.0"
+    }
   },
   "devDependencies": {
     "@turbo/gen": "^1.13.2",
